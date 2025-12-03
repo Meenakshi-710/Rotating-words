@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>3D Tilted Paper</title>
+
+<style>
+body {
+    background: #111;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Consolas', monospace;
+}
+
+.box {
+    width: 280px;
+    height: 280px;
+    background: linear-gradient(to bottom, #d2b48c 60%, rgb(215, 159, 116) 40%);
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    overflow: hidden;
+    position: relative;
+    perspective: 600px;
+}
+
+.white-box {
+    width: 135px;
+    height: 150px;
+    background: #e9ffff;
+    padding: 10px;
+    overflow: hidden;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) rotateX(50deg) rotateZ(0deg);
+    transform-origin: top;
+    bottom: 57px;
+    border-top: 2px solid #333;
+    border-left: 2px solid #333;
+    border-right: 2px solid #333;
+    border-bottom: none;
+}
+
+.white-box p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 32px;
+}
+
+.red-box {
+    width: 180px;
+    height: 120px;
+    bottom: -27px;
+    transform: translateX(-50%) rotateX(-60deg) rotateZ(0deg);
+    transform-origin: top;
+    border-top: none;
+    border-left: 2px solid #333;
+    border-right: 2px solid #333;
+    border-bottom: 2px solid #333;
+}
+
+.white-box.red-box p {
+    font-size: 24px;
+    margin: 0;
+    line-height: 32px;
+}
+
+.marquee {
+    animation: scroll-up 2s linear infinite;
+}
+
+@keyframes scroll-up {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-50%);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+    <div class="white-box">
+        <div class="marquee">
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+        </div>
+    </div>
+    <div class="white-box red-box">
+        <div class="marquee">
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+            <p>Hello World !</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
